@@ -1,0 +1,11 @@
+{
+  "name": "bookshelf-api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Fictional project for testing GitMango.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test"
+  }
+}

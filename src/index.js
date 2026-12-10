@@ -1,15 +1,7 @@
-import { createServer } from 'node:http';
+import http from 'node:http';
+import { createApp } from './app.js';
+import { createCollection } from './store.js';
 
-const server = createServer((req, res) => {
-  const path = new URL(req.url, 'http://localhost').pathname;
-  if (req.method === 'GET' && path === '/health') {
-    res.writeHead(200, { 'content-type': 'application/json' });
-    res.end(JSON.stringify({ status: 'ok' }));
-    return;
-  }
-  res.writeHead(404, { 'content-type': 'application/json' });
-  res.end(JSON.stringify({ error: 'not_found' }));
-});
-
+const handler = await createApp({ books: createCollection(), authors: createCollection(), env: process.env });
 const port = Number(process.env.PORT ?? 3000);
-server.listen(port, () => console.log(`bookshelf-api listening on ${port}`));
+http.createServer(handler).listen(port, () => console.log(`bookshelf-api listening on ${port}`));

@@ -6,7 +6,8 @@ export function createRouter() {
       routes.push({ method, segments: pattern.split('/'), handler });
     },
     match(method, path) {
-      const parts = path.split('/');
+      const clean = path.length > 1 ? path.replace(/\/+$/, '') : path;
+      const parts = clean.split('/');
       let pathFound = false;
       for (const route of routes) {
         const params = matchSegments(route.segments, parts);

@@ -14,3 +14,9 @@ test('tells a wrong method from an unknown path', () => {
   assert.deepEqual(r.match('POST', '/books'), { methodNotAllowed: true });
   assert.equal(r.match('GET', '/nope'), null);
 });
+
+test('a trailing slash still matches', () => {
+  const r = createRouter();
+  r.add('GET', '/books/:id', () => 'h');
+  assert.equal(r.match('GET', '/books/1/').params.id, '1');
+});

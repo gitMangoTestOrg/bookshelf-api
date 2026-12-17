@@ -4,7 +4,7 @@ import { readJson, sendJson } from '../http.js';
 export default function booksWrite(router, ctx) {
   router.add('POST', '/books', async (req, res) => {
     const book = ctx.books.create(await readJson(req));
-    res.writeHead(200, { 'content-type': 'application/json', location: `/books/${book.id}` });
+    res.writeHead(201, { 'content-type': 'application/json', location: `/books/${book.id}` });
     res.end(JSON.stringify(book));
   });
 

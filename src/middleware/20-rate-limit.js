@@ -11,7 +11,7 @@ export default function rateLimit(ctx) {
     res.setHeader('x-ratelimit-limit', String(limit));
     res.setHeader('x-ratelimit-remaining', String(r.remaining));
     if (!r.allowed) {
-      res.setHeader('retry-after', String(r.retryAfterMs));
+      res.setHeader('retry-after', String(Math.ceil(r.retryAfterMs / 1000)));
       return sendJson(res, 429, { error: { code: 'rate_limited', message: 'Too many requests.' } });
     }
     return next();

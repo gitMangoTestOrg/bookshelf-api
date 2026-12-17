@@ -1,5 +1,5 @@
 // In-memory collections. Ids are strings; the counter continues after the highest initial id.
-export function createCollection({ initial = [] } = {}) {
+export function createCollection({ initial = [], onChange = () => {} } = {}) {
   const items = new Map();
   let next = 1;
   for (const rec of initial) {
@@ -18,6 +18,7 @@ export function createCollection({ initial = [] } = {}) {
       const id = String(next++);
       const rec = { ...fields, id, createdAt: new Date().toISOString() };
       items.set(id, rec);
+      onChange();
       return rec;
     },
     update(id, fields) {
@@ -25,10 +26,13 @@ export function createCollection({ initial = [] } = {}) {
       if (!old) return undefined;
       const rec = { ...old, ...fields, id: old.id, createdAt: old.createdAt };
       items.set(old.id, rec);
+      onChange();
       return rec;
     },
     remove(id) {
-      return items.delete(String(id));
+      const removed = items.delete(String(id));
+      if (removed) onChange();
+      return removed;
     },
   };
 }

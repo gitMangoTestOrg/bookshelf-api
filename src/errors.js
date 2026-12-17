@@ -19,6 +19,6 @@ export function errorBody(err) {
   if (err instanceof HttpError) return { error: { code: err.code, message: err.message, details: err.details } };
   const requestId = randomUUID();
   console.error(JSON.stringify({ requestId, stack: err.stack }));
-  const message = process.env.NODE_ENV === 'production' ? 'Internal error' : err.message;
+  const message = 'Internal error';
   return { error: { code: 'internal', message, requestId } };
 }

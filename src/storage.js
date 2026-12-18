@@ -7,7 +7,11 @@ export function createFileStorage(file) {
   return {
     load() {
       if (!fs.existsSync(file)) return { books: [], authors: [] };
-      return JSON.parse(fs.readFileSync(file, 'utf8'));
+      try {
+        return JSON.parse(fs.readFileSync(file, 'utf8'));
+      } catch (err) {
+        throw new Error(`${file} holds corrupt JSON and cannot be loaded: ${err.message}`);
+      }
     },
     save(data) {
       fs.mkdirSync(path.dirname(file), { recursive: true });

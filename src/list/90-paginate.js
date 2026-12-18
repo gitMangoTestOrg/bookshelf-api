@@ -16,7 +16,7 @@ export default {
     meta.page = page;
     meta.limit = limit;
     meta.total = items.length;
-    meta.pages = Math.floor(items.length / limit);
+    meta.pages = Math.ceil(items.length / limit);
     return items.slice((page - 1) * limit, page * limit);
   },
 };

@@ -25,3 +25,14 @@ test('a blank q keeps every book', async () => {
     await s.close();
   }
 });
+
+test('the query is folded too, so AÑOS finds the same book', async () => {
+  const s = await startTestServer();
+  try {
+    s.books.create({ title: 'Cien años de soledad', author: 'Gabriel García Márquez' });
+    const body = await (await fetch(`${s.url}/books?q=${encodeURIComponent('AÑOS')}`)).json();
+    assert.equal(body.items.length, 1);
+  } finally {
+    await s.close();
+  }
+});

@@ -5,7 +5,7 @@ export default {
   apply({ items, query }) {
     const q = (query.q ?? '').trim();
     if (!q) return items;
-    const needle = q.toLowerCase();
+    const needle = fold(q);
     return items.filter((b) => fold(b.title).includes(needle) || fold(b.author ?? '').includes(needle));
   },
 };

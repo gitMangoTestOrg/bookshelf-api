@@ -30,3 +30,29 @@ test('onChange runs after each create, update and remove', () => {
   c.remove(a.id);
   assert.equal(calls, 3);
 });
+
+test('a corrupt JSON file makes load() throw a clear error', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'bookshelf-'));
+  const file = path.join(dir, 'x.json');
+  fs.writeFileSync(file, '{"books": [');
+  assert.throws(() => createFileStorage(file).load(), /holds corrupt JSON/);
+  fs.rmSync(dir, { recursive: true, force: true });
+});
+
+test('save creates a directory several levels deep', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'bookshelf-'));
+  const file = path.join(dir, 'a', 'b', 'c.json');
+  createFileStorage(file).save({ books: [], authors: [] });
+  assert.ok(fs.existsSync(file));
+  fs.rmSync(dir, { recursive: true, force: true });
+});
+
+test('two saves in a row keep the last data and leave no temp file', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'bookshelf-'));
+  const storage = createFileStorage(path.join(dir, 'data.json'));
+  storage.save({ books: [{ id: '1', title: 'Emma' }], authors: [] });
+  storage.save({ books: [{ id: '2', title: 'Persuasion' }], authors: [] });
+  assert.deepEqual(storage.load().books, [{ id: '2', title: 'Persuasion' }]);
+  assert.deepEqual(fs.readdirSync(dir), ['data.json']);
+  fs.rmSync(dir, { recursive: true, force: true });
+});

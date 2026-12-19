@@ -7,7 +7,7 @@ const json = (method, body) => ({ method, headers: { 'content-type': 'applicatio
 test('POST /books creates a book with 201 and a Location header', async () => {
   const s = await startTestServer();
   try {
-    const res = await fetch(`${s.url}/books`, json('POST', { title: 'Emma' }));
+    const res = await fetch(`${s.url}/books`, json('POST', { title: 'Emma', author: 'Jane Austen', year: 1815 }));
     assert.equal(res.status, 201);
     assert.ok(res.headers.get('location').startsWith('/books/'));
   } finally {

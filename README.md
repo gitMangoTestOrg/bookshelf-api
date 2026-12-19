@@ -8,3 +8,23 @@ A small book-catalogue HTTP API on plain Node 22 (ESM, no dependencies).
 - Test: `npm test` (`node --test`).
 - Every pull request that changes behaviour adds a note under `changes/`; CI checks it
   (`scripts/check-changes.mjs`). Titles starting `docs:`, `test:` or `chore:`, and reverts, are exempt.
+
+## Endpoints
+
+| Method | Path | Answers |
+| --- | --- | --- |
+| GET | `/health` | `200` with `{ "status": "ok" }` |
+| GET | `/books` | `200` with `{ "items": [...] }` |
+| GET | `/books/:id` | `200` with the book, `404 not_found` when unknown |
+| POST | `/books` | `201` with the book and a `Location` header, `400 invalid_json` for a bad body |
+| PUT | `/books/:id` | `200` with the updated book, `400 invalid_json`, `404 not_found` when unknown |
+| DELETE | `/books/:id` | `204` with no body, `404 not_found` when unknown |
+
+```sh
+curl -i http://localhost:3000/health
+curl -i http://localhost:3000/books
+curl -i http://localhost:3000/books/1
+curl -i -X POST http://localhost:3000/books -H 'content-type: application/json' -d '{"title":"Emma"}'
+curl -i -X PUT http://localhost:3000/books/1 -H 'content-type: application/json' -d '{"title":"Persuasion"}'
+curl -i -X DELETE http://localhost:3000/books/1
+```

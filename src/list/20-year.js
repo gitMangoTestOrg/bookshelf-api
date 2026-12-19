@@ -8,6 +8,6 @@ export default {
     const from = yearFrom === undefined ? -Infinity : Number(yearFrom);
     const to = yearTo === undefined ? Infinity : Number(yearTo);
     if (from > to) throw new HttpError(400, 'invalid_year_range', 'yearFrom must not be greater than yearTo.');
-    return items.filter((b) => b.year >= from && b.year < to);
+    return items.filter((b) => b.year >= from && b.year <= to);
   },
 };

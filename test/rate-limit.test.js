@@ -56,3 +56,18 @@ test('/health is exempt from the limit', async () => {
     await s.close();
   }
 });
+
+test('buckets idle for ten minutes are dropped', () => {
+  let t = 0;
+  const r = createRateLimiter({ limit: 5, now: () => t });
+  r.take('a');
+  t = 11 * 60 * 1000;
+  r.take('b');
+  assert.equal(r.size, 1);
+});
+
+test('the limiter keeps at most 10,000 clients, dropping the oldest', () => {
+  const r = createRateLimiter({ limit: 5, now: () => 0 });
+  for (let i = 0; i < 10001; i++) r.take(`client-${i}`);
+  assert.equal(r.size, 10000);
+});

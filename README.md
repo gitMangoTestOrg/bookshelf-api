@@ -16,8 +16,8 @@ A small book-catalogue HTTP API on plain Node 22 (ESM, no dependencies).
 | GET | `/health` | `200` with `{ "status": "ok" }` |
 | GET | `/books` | `200` with `{ "items": [...] }` |
 | GET | `/books/:id` | `200` with the book, `404 not_found` when unknown |
-| POST | `/books` | `201` with the book and a `Location` header, `400 invalid_json` for a bad body |
-| PUT | `/books/:id` | `200` with the updated book, `400 invalid_json`, `404 not_found` when unknown |
+| POST | `/books` | `201` with the book and a `Location` header, `400 invalid_json` for a bad body, `400 validation_failed` for a book that breaks the rules |
+| PUT | `/books/:id` | `200` with the updated book, `400 invalid_json` or `validation_failed`, `404 not_found` when unknown |
 | DELETE | `/books/:id` | `204` with no body, `404 not_found` when unknown |
 
 ```sh

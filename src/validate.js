@@ -10,7 +10,7 @@ export function validIsbn(value) {
   }
   if (/^\d{13}$/.test(s)) {
     let sum = 0;
-    for (let i = 0; i < 13; i++) sum += Number(s[i]) * (i % 2 === 0 ? 3 : 1);
+    for (let i = 0; i < 13; i++) sum += Number(s[i]) * (i % 2 === 0 ? 1 : 3);
     return sum % 10 === 0;
   }
   return false;

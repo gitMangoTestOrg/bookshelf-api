@@ -34,3 +34,7 @@ test('an ISBN-10 checksum is checked', () => {
 test('a wrong ISBN-13 checksum is rejected', () => {
   assert.equal(validIsbn('978-0-306-40615-8'), false);
 });
+
+test('a valid ISBN-13 is accepted', () => {
+  assert.equal(validIsbn('978-0-306-40615-7'), true);
+});

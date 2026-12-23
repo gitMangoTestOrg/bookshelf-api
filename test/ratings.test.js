@@ -42,3 +42,15 @@ test('an unknown book is 404 for both verbs', async () => {
     await s.close();
   }
 });
+
+test('a score of 0 is refused with 400 validation_failed', async () => {
+  const s = await startTestServer();
+  try {
+    const book = s.books.create({ title: 'Emma' });
+    const res = await rate(s.url, book.id, 0);
+    assert.equal(res.status, 400);
+    assert.equal((await res.json()).error.code, 'validation_failed');
+  } finally {
+    await s.close();
+  }
+});

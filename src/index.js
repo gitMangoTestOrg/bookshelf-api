@@ -3,6 +3,7 @@ import { createApp } from './app.js';
 import { loadConfig } from './config.js';
 import { createCollection } from './store.js';
 import { createFileStorage } from './storage.js';
+import { installShutdown } from './shutdown.js';
 
 let config;
 try {
@@ -19,4 +20,6 @@ const books = createCollection({ initial: data.books, onChange });
 const authors = createCollection({ initial: data.authors, onChange });
 
 const handler = await createApp({ books, authors, env: process.env });
-http.createServer(handler).listen(config.port, () => console.log(`bookshelf-api listening on ${config.port}`));
+const server = http.createServer(handler);
+server.listen(config.port, () => console.log(`bookshelf-api listening on ${config.port}`));
+installShutdown(server, { save: onChange });

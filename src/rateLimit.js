@@ -12,7 +12,7 @@ export function createRateLimiter({ limit, now = () => Date.now() }) {
     if (t - lastSweep < SWEEP_MS) return;
     lastSweep = t;
     for (const [key, b] of buckets) {
-      if ((t - b.at) / 1000 > IDLE_MS) buckets.delete(key);
+      if (t - b.at > IDLE_MS) buckets.delete(key);
     }
   };
   return {

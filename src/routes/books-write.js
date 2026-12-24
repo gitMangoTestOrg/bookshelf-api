@@ -1,6 +1,7 @@
 import { HttpError } from '../errors.js';
 import { readJson, sendJson } from '../http.js';
 import { validateBook } from '../validate.js';
+import { findBookOr404 } from '../lookup.js';
 
 function checked(input, options) {
   const result = validateBook(input, options);
@@ -16,12 +17,12 @@ export default function booksWrite(router, ctx) {
   });
 
   router.add('PUT', '/books/:id', async (req, res, { id }) => {
-    if (!ctx.books.get(id)) throw new HttpError(404, 'not_found', 'Book not found.');
+    findBookOr404(ctx.books, id);
     sendJson(res, 200, ctx.books.update(id, checked(await readJson(req), { partial: true })));
   });
 
   router.add('DELETE', '/books/:id', (req, res, { id }) => {
-    if (!ctx.books.get(id)) throw new HttpError(404, 'not_found', 'Book not found.');
+    findBookOr404(ctx.books, id);
     ctx.books.remove(id);
     res.writeHead(204);
     res.end();

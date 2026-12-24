@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { HttpError } from '../errors.js';
+import { findBookOr404 } from '../lookup.js';
 import { sendJson } from '../http.js';
 
 const listDir = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'list');
@@ -17,8 +17,7 @@ async function listSteps() {
 
 export default function booksRead(router, ctx) {
   router.add('GET', '/books/:id', (req, res, { id }) => {
-    const book = ctx.books.get(id);
-    if (!book) throw new HttpError(404, 'not_found', 'Book not found.');
+    const book = findBookOr404(ctx.books, id);
     const body = JSON.stringify(book);
     const etag = `W/"${createHash('sha256').update(body).digest('hex').slice(0, 16)}"`;
     if (req.headers['if-none-match'] === etag) {

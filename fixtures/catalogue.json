@@ -1,0 +1,806 @@
+{
+  "authors": [
+    {
+      "key": "author-01",
+      "name": "Ada Marlow",
+      "born": 1857
+    },
+    {
+      "key": "author-02",
+      "name": "Ada Okonkwo",
+      "born": 1894
+    },
+    {
+      "key": "author-03",
+      "name": "Ada Varga",
+      "born": 1931
+    },
+    {
+      "key": "author-04",
+      "name": "Ada Lindqvist",
+      "born": 1968
+    },
+    {
+      "key": "author-05",
+      "name": "Ada Restrepo",
+      "born": 1845
+    },
+    {
+      "key": "author-06",
+      "name": "Bruno Marlow",
+      "born": 1882
+    },
+    {
+      "key": "author-07",
+      "name": "Bruno Okonkwo",
+      "born": 1919
+    },
+    {
+      "key": "author-08",
+      "name": "Bruno Varga",
+      "born": 1956
+    },
+    {
+      "key": "author-09",
+      "name": "Bruno Lindqvist",
+      "born": 1833
+    },
+    {
+      "key": "author-10",
+      "name": "Bruno Restrepo",
+      "born": 1870
+    },
+    {
+      "key": "author-11",
+      "name": "Clara Marlow",
+      "born": 1907
+    },
+    {
+      "key": "author-12",
+      "name": "Clara Okonkwo",
+      "born": 1944
+    },
+    {
+      "key": "author-13",
+      "name": "Clara Varga",
+      "born": 1821
+    },
+    {
+      "key": "author-14",
+      "name": "Clara Lindqvist",
+      "born": 1858
+    },
+    {
+      "key": "author-15",
+      "name": "Clara Restrepo",
+      "born": 1895
+    },
+    {
+      "key": "author-16",
+      "name": "Dmitri Marlow",
+      "born": 1932
+    },
+    {
+      "key": "author-17",
+      "name": "Dmitri Okonkwo",
+      "born": 1969
+    },
+    {
+      "key": "author-18",
+      "name": "Dmitri Varga",
+      "born": 1846
+    },
+    {
+      "key": "author-19",
+      "name": "Dmitri Lindqvist",
+      "born": 1883
+    },
+    {
+      "key": "author-20",
+      "name": "Dmitri Restrepo",
+      "born": 1920
+    },
+    {
+      "key": "author-21",
+      "name": "Elena Marlow",
+      "born": 1957
+    },
+    {
+      "key": "author-22",
+      "name": "Elena Okonkwo",
+      "born": 1834
+    },
+    {
+      "key": "author-23",
+      "name": "Elena Varga",
+      "born": 1871
+    },
+    {
+      "key": "author-24",
+      "name": "Elena Lindqvist",
+      "born": 1908
+    },
+    {
+      "key": "author-25",
+      "name": "Elena Restrepo",
+      "born": 1945
+    },
+    {
+      "key": "author-26",
+      "name": "Farid Marlow",
+      "born": 1822
+    },
+    {
+      "key": "author-27",
+      "name": "Farid Okonkwo",
+      "born": 1859
+    },
+    {
+      "key": "author-28",
+      "name": "Farid Varga",
+      "born": 1896
+    },
+    {
+      "key": "author-29",
+      "name": "Farid Lindqvist",
+      "born": 1933
+    },
+    {
+      "key": "author-30",
+      "name": "Farid Restrepo",
+      "born": 1970
+    },
+    {
+      "key": "author-31",
+      "name": "Greta Marlow",
+      "born": 1847
+    },
+    {
+      "key": "author-32",
+      "name": "Greta Okonkwo",
+      "born": 1884
+    },
+    {
+      "key": "author-33",
+      "name": "Greta Varga",
+      "born": 1921
+    },
+    {
+      "key": "author-34",
+      "name": "Greta Lindqvist",
+      "born": 1958
+    },
+    {
+      "key": "author-35",
+      "name": "Greta Restrepo",
+      "born": 1835
+    },
+    {
+      "key": "author-36",
+      "name": "Hiro Marlow",
+      "born": 1872
+    },
+    {
+      "key": "author-37",
+      "name": "Hiro Okonkwo",
+      "born": 1909
+    },
+    {
+      "key": "author-38",
+      "name": "Hiro Varga",
+      "born": 1946
+    },
+    {
+      "key": "author-39",
+      "name": "Hiro Lindqvist",
+      "born": 1823
+    },
+    {
+      "key": "author-40",
+      "name": "Hiro Restrepo",
+      "born": 1860
+    }
+  ],
+  "books": [
+    {
+      "title": "The Silent Garden",
+      "authorKey": "author-08",
+      "year": 1908,
+      "isbn": "9781000079197"
+    },
+    {
+      "title": "The Silent Lighthouse",
+      "authorKey": "author-15",
+      "year": 1961,
+      "isbn": "9781000158380"
+    },
+    {
+      "title": "The Silent Atlas",
+      "authorKey": "author-22",
+      "year": 2014,
+      "isbn": "9781000237573"
+    },
+    {
+      "title": "The Silent River",
+      "authorKey": "author-29",
+      "year": 1902,
+      "isbn": "9781000316766"
+    },
+    {
+      "title": "The Silent Orchard",
+      "authorKey": "author-36",
+      "year": 1955,
+      "isbn": "9781000395952"
+    },
+    {
+      "title": "The Silent Compass",
+      "authorKey": "author-03",
+      "year": 2008,
+      "isbn": "9781000475142"
+    },
+    {
+      "title": "The Silent Harbour",
+      "authorKey": "author-10",
+      "year": 1896,
+      "isbn": "9781000554335"
+    },
+    {
+      "title": "The Silent Ledger",
+      "authorKey": "author-17",
+      "year": 1949,
+      "isbn": "9781000633528"
+    },
+    {
+      "title": "The Silent Meridian",
+      "authorKey": "author-24",
+      "year": 2002,
+      "isbn": "9781000712711"
+    },
+    {
+      "title": "The Silent Station",
+      "authorKey": "author-31",
+      "year": 1890,
+      "isbn": "9781000791907"
+    },
+    {
+      "title": "The Last Garden",
+      "authorKey": "author-38",
+      "year": 1943,
+      "isbn": "9781000871098"
+    },
+    {
+      "title": "The Last Lighthouse",
+      "authorKey": "author-05",
+      "year": 1996,
+      "isbn": "9781000950281"
+    },
+    {
+      "title": "The Last Atlas",
+      "authorKey": "author-12",
+      "year": 1884,
+      "isbn": "9781001029474"
+    },
+    {
+      "title": "The Last River",
+      "authorKey": "author-19",
+      "year": 1937,
+      "isbn": "9781001108667"
+    },
+    {
+      "title": "The Last Orchard",
+      "authorKey": "author-26",
+      "year": 1990,
+      "isbn": "9781001187853"
+    },
+    {
+      "title": "The Last Compass",
+      "authorKey": "author-33",
+      "year": 1878,
+      "isbn": "9781001267043"
+    },
+    {
+      "title": "The Last Harbour",
+      "authorKey": "author-40",
+      "year": 1931,
+      "isbn": "9781001346236"
+    },
+    {
+      "title": "The Last Ledger",
+      "authorKey": "author-07",
+      "year": 1984,
+      "isbn": "9781001425429"
+    },
+    {
+      "title": "The Last Meridian",
+      "authorKey": "author-14",
+      "year": 1872,
+      "isbn": "9781001504612"
+    },
+    {
+      "title": "The Last Station",
+      "authorKey": "author-21",
+      "year": 1925,
+      "isbn": "9781001583808"
+    },
+    {
+      "title": "A Winter Garden",
+      "authorKey": "author-28",
+      "year": 1978,
+      "isbn": "9781001662992"
+    },
+    {
+      "title": "A Winter Lighthouse",
+      "authorKey": "author-35",
+      "year": 1866,
+      "isbn": "9781001742182"
+    },
+    {
+      "title": "A Winter Atlas",
+      "authorKey": "author-02",
+      "year": 1919,
+      "isbn": "9781001821375"
+    },
+    {
+      "title": "A Winter River",
+      "authorKey": "author-09",
+      "year": 1972,
+      "isbn": "9781001900568"
+    },
+    {
+      "title": "A Winter Orchard",
+      "authorKey": "author-16",
+      "year": 1860,
+      "isbn": "9781001979755"
+    },
+    {
+      "title": "A Winter Compass",
+      "authorKey": "author-23",
+      "year": 1913,
+      "isbn": "9781002058947"
+    },
+    {
+      "title": "A Winter Harbour",
+      "authorKey": "author-30",
+      "year": 1966,
+      "isbn": "9781002138137"
+    },
+    {
+      "title": "A Winter Ledger",
+      "authorKey": "author-37",
+      "year": 2019,
+      "isbn": "9781002217320"
+    },
+    {
+      "title": "A Winter Meridian",
+      "authorKey": "author-04",
+      "year": 1907,
+      "isbn": "9781002296516"
+    },
+    {
+      "title": "A Winter Station",
+      "authorKey": "author-11",
+      "year": 1960,
+      "isbn": "9781002375709"
+    },
+    {
+      "title": "The Iron Garden",
+      "authorKey": "author-18",
+      "year": 2013,
+      "isbn": "9781002454893"
+    },
+    {
+      "title": "The Iron Lighthouse",
+      "authorKey": "author-25",
+      "year": 1901,
+      "isbn": "9781002534083"
+    },
+    {
+      "title": "The Iron Atlas",
+      "authorKey": "author-32",
+      "year": 1954,
+      "isbn": "9781002613276"
+    },
+    {
+      "title": "The Iron River",
+      "authorKey": "author-39",
+      "year": 2007,
+      "isbn": "9781002692462"
+    },
+    {
+      "title": "The Iron Orchard",
+      "authorKey": "author-06",
+      "year": 1895,
+      "isbn": "9781002771655"
+    },
+    {
+      "title": "The Iron Compass",
+      "authorKey": "author-13",
+      "year": 1948,
+      "isbn": "9781002850848"
+    },
+    {
+      "title": "The Iron Harbour",
+      "authorKey": "author-20",
+      "year": 2001,
+      "isbn": "9781002930038"
+    },
+    {
+      "title": "The Iron Ledger",
+      "authorKey": "author-27",
+      "year": 1889,
+      "isbn": "9781003009221"
+    },
+    {
+      "title": "The Iron Meridian",
+      "authorKey": "author-34",
+      "year": 1942,
+      "isbn": "9781003088417"
+    },
+    {
+      "title": "The Iron Station",
+      "authorKey": "author-01",
+      "year": 1995,
+      "isbn": "9781003167600"
+    },
+    {
+      "title": "The Hidden Garden",
+      "authorKey": "author-08",
+      "year": 1883,
+      "isbn": "9781003246794"
+    },
+    {
+      "title": "The Hidden Lighthouse",
+      "authorKey": "author-15",
+      "year": 1936,
+      "isbn": "9781003325987"
+    },
+    {
+      "title": "The Hidden Atlas",
+      "authorKey": "author-22",
+      "year": 1989,
+      "isbn": "9781003405177"
+    },
+    {
+      "title": "The Hidden River",
+      "authorKey": "author-29",
+      "year": 1877,
+      "isbn": "9781003484363"
+    },
+    {
+      "title": "The Hidden Orchard",
+      "authorKey": "author-36",
+      "year": 1930,
+      "isbn": "9781003563556"
+    },
+    {
+      "title": "The Hidden Compass",
+      "authorKey": "author-03",
+      "year": 1983,
+      "isbn": "9781003642749"
+    },
+    {
+      "title": "The Hidden Harbour",
+      "authorKey": "author-10",
+      "year": 1871,
+      "isbn": "9781003721932"
+    },
+    {
+      "title": "The Hidden Ledger",
+      "authorKey": "author-17",
+      "year": 1924,
+      "isbn": "9781003801122"
+    },
+    {
+      "title": "The Hidden Meridian",
+      "authorKey": "author-24",
+      "year": 1977,
+      "isbn": "9781003880318"
+    },
+    {
+      "title": "The Hidden Station",
+      "authorKey": "author-31",
+      "year": 1865,
+      "isbn": "9781003959502"
+    },
+    {
+      "title": "Notes from Garden",
+      "authorKey": "author-38",
+      "year": 1918,
+      "isbn": "9781004038695"
+    },
+    {
+      "title": "Notes from Lighthouse",
+      "authorKey": "author-05",
+      "year": 1971,
+      "isbn": "9781004117888"
+    },
+    {
+      "title": "Notes from Atlas",
+      "authorKey": "author-12",
+      "year": 1859,
+      "isbn": "9781004197071"
+    },
+    {
+      "title": "Notes from River",
+      "authorKey": "author-19",
+      "year": 1912,
+      "isbn": "9781004276264"
+    },
+    {
+      "title": "Notes from Orchard",
+      "authorKey": "author-26",
+      "year": 1965,
+      "isbn": "9781004355457"
+    },
+    {
+      "title": "Notes from Compass",
+      "authorKey": "author-33",
+      "year": 2018,
+      "isbn": "9781004434640"
+    },
+    {
+      "title": "Notes from Harbour",
+      "authorKey": "author-40",
+      "year": 1906,
+      "isbn": "9781004513833"
+    },
+    {
+      "title": "Notes from Ledger",
+      "authorKey": "author-07",
+      "year": 1959,
+      "isbn": "9781004593026"
+    },
+    {
+      "title": "Notes from Meridian",
+      "authorKey": "author-14",
+      "year": 2012,
+      "isbn": "9781004672219"
+    },
+    {
+      "title": "Notes from Station",
+      "authorKey": "author-21",
+      "year": 1900,
+      "isbn": "9781004751402"
+    },
+    {
+      "title": "Letters to Garden",
+      "authorKey": "author-28",
+      "year": 1953,
+      "isbn": "9781004830596"
+    },
+    {
+      "title": "Letters to Lighthouse",
+      "authorKey": "author-35",
+      "year": 2006,
+      "isbn": "9781004909780"
+    },
+    {
+      "title": "Letters to Atlas",
+      "authorKey": "author-02",
+      "year": 1894,
+      "isbn": "9781004988976"
+    },
+    {
+      "title": "Letters to River",
+      "authorKey": "author-09",
+      "year": 1947,
+      "isbn": "9781005068165"
+    },
+    {
+      "title": "Letters to Orchard",
+      "authorKey": "author-16",
+      "year": 2000,
+      "isbn": "9781005147358"
+    },
+    {
+      "title": "Letters to Compass",
+      "authorKey": "author-23",
+      "year": 1888,
+      "isbn": "9781005226541"
+    },
+    {
+      "title": "Letters to Harbour",
+      "authorKey": "author-30",
+      "year": 1941,
+      "isbn": "9781005305734"
+    },
+    {
+      "title": "Letters to Ledger",
+      "authorKey": "author-37",
+      "year": 1994,
+      "isbn": "9781005384920"
+    },
+    {
+      "title": "Letters to Meridian",
+      "authorKey": "author-04",
+      "year": 1882,
+      "isbn": "9781005464110"
+    },
+    {
+      "title": "Letters to Station",
+      "authorKey": "author-11",
+      "year": 1935,
+      "isbn": "9781005543303"
+    },
+    {
+      "title": "The Quiet Garden",
+      "authorKey": "author-18",
+      "year": 1988,
+      "isbn": "9781005622497"
+    },
+    {
+      "title": "The Quiet Lighthouse",
+      "authorKey": "author-25",
+      "year": 1876,
+      "isbn": "9781005701680"
+    },
+    {
+      "title": "The Quiet Atlas",
+      "authorKey": "author-32",
+      "year": 1929,
+      "isbn": "9781005780876"
+    },
+    {
+      "title": "The Quiet River",
+      "authorKey": "author-39",
+      "year": 1982,
+      "isbn": "9781005860066"
+    },
+    {
+      "title": "The Quiet Orchard",
+      "authorKey": "author-06",
+      "year": 1870,
+      "isbn": "9781005939250"
+    },
+    {
+      "title": "The Quiet Compass",
+      "authorKey": "author-13",
+      "year": 1923,
+      "isbn": "9781006018442"
+    },
+    {
+      "title": "The Quiet Harbour",
+      "authorKey": "author-20",
+      "year": 1976,
+      "isbn": "9781006097638"
+    },
+    {
+      "title": "The Quiet Ledger",
+      "authorKey": "author-27",
+      "year": 1864,
+      "isbn": "9781006176821"
+    },
+    {
+      "title": "The Quiet Meridian",
+      "authorKey": "author-34",
+      "year": 1917,
+      "isbn": "9781006256011"
+    },
+    {
+      "title": "The Quiet Station",
+      "authorKey": "author-01",
+      "year": 1970,
+      "isbn": "9781006335204"
+    },
+    {
+      "title": "Beneath the Garden",
+      "authorKey": "author-08",
+      "year": 1858,
+      "isbn": "9781006414398"
+    },
+    {
+      "title": "Beneath the Lighthouse",
+      "authorKey": "author-15",
+      "year": 1911,
+      "isbn": "9781006493584"
+    },
+    {
+      "title": "Beneath the Atlas",
+      "authorKey": "author-22",
+      "year": 1964,
+      "isbn": "9781006572777"
+    },
+    {
+      "title": "Beneath the River",
+      "authorKey": "author-29",
+      "year": 2017,
+      "isbn": "9781006651960"
+    },
+    {
+      "title": "Beneath the Orchard",
+      "authorKey": "author-36",
+      "year": 1905,
+      "isbn": "9781006731150"
+    },
+    {
+      "title": "Beneath the Compass",
+      "authorKey": "author-03",
+      "year": 1958,
+      "isbn": "9781006810343"
+    },
+    {
+      "title": "Beneath the Harbour",
+      "authorKey": "author-10",
+      "year": 2011,
+      "isbn": "9781006889530"
+    },
+    {
+      "title": "Beneath the Ledger",
+      "authorKey": "author-17",
+      "year": 1899,
+      "isbn": "9781006968723"
+    },
+    {
+      "title": "Beneath the Meridian",
+      "authorKey": "author-24",
+      "year": 1952,
+      "isbn": "9781007047915"
+    },
+    {
+      "title": "Beneath the Station",
+      "authorKey": "author-31",
+      "year": 2005,
+      "isbn": "9781007127105"
+    },
+    {
+      "title": "Ballad of the Garden",
+      "authorKey": "author-38",
+      "year": 1893,
+      "isbn": "9781007206299"
+    },
+    {
+      "title": "Ballad of the Lighthouse",
+      "authorKey": "author-05",
+      "year": 1946,
+      "isbn": "9781007285485"
+    },
+    {
+      "title": "Ballad of the Atlas",
+      "authorKey": "author-12",
+      "year": 1999,
+      "isbn": "9781007364678"
+    },
+    {
+      "title": "Ballad of the River",
+      "authorKey": "author-19",
+      "year": 1887,
+      "isbn": "9781007443861"
+    },
+    {
+      "title": "Ballad of the Orchard",
+      "authorKey": "author-26",
+      "year": 1940,
+      "isbn": "9781007523051"
+    },
+    {
+      "title": "Ballad of the Compass",
+      "authorKey": "author-33",
+      "year": 1993,
+      "isbn": "9781007602244"
+    },
+    {
+      "title": "Ballad of the Harbour",
+      "authorKey": "author-40",
+      "year": 1881,
+      "isbn": "9781007681430"
+    },
+    {
+      "title": "Ballad of the Ledger",
+      "authorKey": "author-07",
+      "year": 1934,
+      "isbn": "9781007760623"
+    },
+    {
+      "title": "Ballad of the Meridian",
+      "authorKey": "author-14",
+      "year": 1987,
+      "isbn": "9781007839817"
+    },
+    {
+      "title": "Ballad of the Station",
+      "authorKey": "author-21",
+      "year": 1875,
+      "isbn": "9781007919007"
+    }
+  ]
+}

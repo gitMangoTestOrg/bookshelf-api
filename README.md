@@ -28,3 +28,5 @@ curl -i -X POST http://localhost:3000/books -H 'content-type: application/json' 
 curl -i -X PUT http://localhost:3000/books/1 -H 'content-type: application/json' -d '{"title":"Persuasion"}'
 curl -i -X DELETE http://localhost:3000/books/1
 ```
+
+- API reference: [docs/API.md](docs/API.md) lists every endpoint, its parameters and errors.
